@@ -1,0 +1,49 @@
+/* 基本設定 */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0a0e14; /* 深科技感背景 */
+    color: #e0e0e0;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    padding: 80px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Hero Section */
+#hero {
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h1 { font-size: 3rem; color: #64ffda; }
+
+.cta-group button {
+    padding: 12px 24px;
+    margin: 10px;
+    background: transparent;
+    border: 1px solid #64ffda;
+    color: #64ffda;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta-group button:hover { background: #64ffda; color: #0a0e14; }
+
+/* Contact Links */
+.contact-links { list-style: none; padding: 0; }
+.contact-links li { margin: 10px 0; }
+.contact-links a { color: #64ffda; text-decoration: none; }
+
+/* Responsive */
+@media (max-width: 600px) {
+    h1 { font-size: 2rem; }
+}
