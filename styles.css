@@ -1,49 +1,95 @@
 /* 基本設定 */
 body {
-    font-family: 'Segoe UI', sans-serif;
-    background-color: #0a0e14; /* 深科技感背景 */
-    color: #e0e0e0;
+    font-family: 'ZCOOL+KuaiLe', 'Segoe UI', cursive, sans-serif;
+    background: linear-gradient(180deg, #ffc2d1 0%, #ffe5ec 50%, #bde0fe 100%);
+    color: #ff4d6d;
     line-height: 1.6;
     margin: 0;
     padding: 0;
+    overflow-x: hidden;
+}
+
+/* 泡泡背景效果 */
+.ocean-bg {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    z-index: -1;
+    background: radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.4) 0%, transparent 20%),
+                radial-gradient(circle at 80% 70%, rgba(255, 255, 255, 0.3) 0%, transparent 30%);
 }
 
 section {
-    padding: 80px 20px;
+    padding: 60px 20px;
     max-width: 800px;
-    margin: auto;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(255, 182, 193, 0.5);
+    border: 3px solid #ffb3c1;
+    text-align: center;
 }
 
 /* Hero Section */
 #hero {
-    height: 60vh;
+    height: 70vh;
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
-    text-align: center;
+    border: none;
+    background: transparent;
+    box-shadow: none;
 }
 
-h1 { font-size: 3rem; color: #64ffda; }
+.shell-frame h1 {
+    font-size: 3.5rem;
+    color: #ff4d6d;
+    text-shadow: 3px 3px 0px #fff, 0 0 20px #ffb3c1;
+    margin-bottom: 20px;
+}
 
+/* 按鈕風格 */
 .cta-group button {
-    padding: 12px 24px;
-    margin: 10px;
-    background: transparent;
-    border: 1px solid #64ffda;
-    color: #64ffda;
+    padding: 15px 30px;
+    margin: 15px;
+    background: #ff758f;
+    border: 2px solid #fff;
+    color: white;
+    border-radius: 50px;
+    font-size: 1.1rem;
     cursor: pointer;
     transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(255, 117, 143, 0.4);
 }
 
-.cta-group button:hover { background: #64ffda; color: #0a0e14; }
+.cta-group button:hover {
+    transform: scale(1.1) rotate(-2deg);
+    background: #ff4d6d;
+    box-shadow: 0 0 20px #ff758f;
+}
 
-/* Contact Links */
+/* 聯絡連結 */
 .contact-links { list-style: none; padding: 0; }
-.contact-links li { margin: 10px 0; }
-.contact-links a { color: #64ffda; text-decoration: none; }
+.contact-links li { margin: 15px 0; }
+.contact-links a { 
+    color: #ff4d6d; 
+    text-decoration: none; 
+    font-weight: bold;
+    font-size: 1.2rem;
+}
 
-/* Responsive */
+.contact-links a:hover {
+    color: #a2d2ff;
+    text-shadow: 0 0 10px #fff;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #ff758f;
+    font-weight: bold;
+}
+
+/* 響應式 */
 @media (max-width: 600px) {
-    h1 { font-size: 2rem; }
+    h1 { font-size: 2.2rem; }
 }
